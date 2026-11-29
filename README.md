@@ -34,7 +34,7 @@
 
 Synced automatically by SolveBase.
 
-**Total solved: 92**
+**Total solved: 93**
 
 ## Codeforces
 
@@ -51,13 +51,14 @@ Solutions by [hiddeninvariants](https://codeforces.com/profile/hiddeninvariants)
 
 Solutions organized by primary topic folder.
 
-**Solved: 90**
+**Solved: 91**
 
 | Topic | Solved |
 | --- | --- |
 | [binary-search](./leetcode/binary-search) | 2 |
 | [C++](./leetcode/C++) | 40 |
 | [hash-table](./leetcode/hash-table) | 5 |
+| [heap-priority-queue](./leetcode/heap-priority-queue) | 1 |
 | [Patterns](./leetcode/Patterns) | 40 |
 | [two-pointers](./leetcode/two-pointers) | 3 |
 
