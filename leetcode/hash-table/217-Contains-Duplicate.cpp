@@ -7,7 +7,7 @@ class Solution{
         unordered_set<int>seen;
 
         for(int i = 0; i < n; i++){
-            if(seen.find(arr[i]) != seen.end()){
+            if(seen.count(arr[i])){
                 return true;
             }
             seen.insert(arr[i]);
