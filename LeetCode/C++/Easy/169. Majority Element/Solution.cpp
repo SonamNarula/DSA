@@ -1,21 +1,23 @@
 class Solution {
 public:
     int majorityElement(vector<int>& nums) {
+
         int n = nums.size();
-        int cnt = 0;
-        int ans = 0;
+
+        // Store element and its frequency
+        unordered_map<int, int> freq;
 
         for (int i = 0; i < n; i++) {
-            if (cnt == 0) {
-                ans = nums[i];
-            }
-            if (ans == nums[i]) {
-                cnt++;
-            } else {
-                cnt--;
+
+            // Increment frequency of current element
+            freq[nums[i]]++;
+
+            // Check if current element is majority
+            if (freq[nums[i]] > n / 2) {
+                return nums[i];
             }
         }
 
-        return ans;
+        return -1;
     }
 };
