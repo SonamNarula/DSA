@@ -9,7 +9,7 @@ Array, Hash Table, Divide and Conquer, Sorting, Counting, Boyer–Moore Majority
 
 ### 🚀 Performance
 - **Runtime:** 0 ms
-- **Memory:** 42.1 MB
+- **Memory:** 28.1 MB
 
 ---
 
