@@ -3,7 +3,7 @@
 Track your progress on the Curated 100hrs DSA core interview preparation list.
 
 ## Progress
-- **Completed:** 29 / 238 (12.2%)
+- **Completed:** 30 / 238 (12.6%)
 
 ---
 
@@ -92,7 +92,7 @@ Track your progress on the Curated 100hrs DSA core interview preparation list.
 - [ ] Single Number
 - [ ] Single Element in a Sorted Array
 - [x] [Majority Element](./C++/Easy/169. Majority Element/)
-- [ ] Majority Element II
+- [x] [Majority Element II](./C++/Medium/229. Majority Element II/)
 - [ ] Count Nice Pairs
 
 ### 📂 MODULE  3.5: SORTINGBASED THINKING Sort
