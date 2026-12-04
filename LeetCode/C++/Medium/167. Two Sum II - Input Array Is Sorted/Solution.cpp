@@ -1,23 +1,20 @@
 class Solution {
 public:
-    vector<int> twoSum(vector<int>& numbers, int target) {
-        int n = numbers.size();
+    vector<int> twoSum(vector<int>& nums, int target) {
 
-        int left = 0;
-        int right = n - 1;
+        int n = nums.size();
+        int i = 0;
+        int j = n - 1;
 
-        while (left < right) {
-            if (numbers[left] + numbers[right] == target) {
-                return {left + 1, right + 1};
+        while (i < j) {
+            if (nums[i] + nums[j] == target) {
+                return {i + 1, j + 1};
+            } else if (nums[i] + nums[j] > target) {
+                j--;
+            } else {
+                i++;
             }
-
-            else if (numbers[left] + numbers[right] > target) {
-                right--;
-            }
-
-            else
-            left++;
         }
-        return { };
+        return {};
     }
 };
