@@ -8,8 +8,8 @@
 Array, Sliding Window
 
 ### 🚀 Performance
-- **Runtime:** 2 ms
-- **Memory:** 113.4 MB
+- **Runtime:** 1 ms
+- **Memory:** 113.7 MB
 
 ---
 

@@ -1,33 +1,33 @@
+
 class Solution {
 public:
     double findMaxAverage(vector<int>& nums, int k) {
 
         int n = nums.size();
 
-        // Step 1: Calculate first window sum
-        double windowSum = 0;
+        int left = 0;
+        int sum = 0;
+        int maxSum = INT_MIN;
 
-        for (int i = 0; i < k; i++) {
-            windowSum += nums[i];
+        for (int right = 0; right < n; right++) {
+
+            // Add incoming element
+            sum += nums[right];
+
+            // Window size becomes k
+            if (right - left + 1 == k) {
+
+                // Update maximum sum
+                maxSum = max(maxSum, sum);
+
+                // Remove outgoing element
+                sum -= nums[left];
+
+                // Slide window
+                left++;
+            }
         }
 
-        // Step 2: Initially first window is maximum
-        double maxSum = windowSum;
-
-        // Step 3: Start sliding from index k
-        for (int right = k; right < n; right++) {
-
-
-            windowSum -= nums[right - k];
-
-
-            windowSum += nums[right];
-
-
-            maxSum = max(maxSum, windowSum);
-        }
-
-        // Step 4: Convert maximum sum into average
-        return maxSum / k;
+        return (double)maxSum / k;
     }
 };
