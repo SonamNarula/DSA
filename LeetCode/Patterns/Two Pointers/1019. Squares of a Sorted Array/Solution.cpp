@@ -2,11 +2,14 @@ class Solution {
 public:
     vector<int> sortedSquares(vector<int>& nums) {
         int n = nums.size();
-        for(int i = 0; i< n; i++){
-            nums[i] = nums[i]*nums[i];
-        }
-        sort(nums.begin(), nums.end());
+        vector<int> square;
 
-        return nums;
+        for (int i = 0; i < n; i++) {
+            square.push_back(nums[i] * nums[i]);
+        }
+
+        sort(square.begin(), square.end());
+
+        return square;
     }
 };
