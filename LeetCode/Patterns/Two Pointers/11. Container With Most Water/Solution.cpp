@@ -1,19 +1,28 @@
 class Solution {
- public:
-  int maxArea(vector<int>& height) {
-    int ans = 0;
-    int l = 0;
-    int r = height.size() - 1;
+public:
+    int maxArea(vector<int>& height) {
+        int left = 0;
+        int right = height.size() - 1;
 
-    while (l < r) {
-      const int minHeight = min(height[l], height[r]);
-      ans = max(ans, minHeight * (r - l));
-      if (height[l] < height[r])
-        ++l;
-      else
-        --r;
+        int maxArea = 0;
+
+        while (left < right) {
+            int width = right - left;
+
+            int waterHeight = min(height[left], height[right]);
+
+            int area = width * waterHeight;
+
+            maxArea = max(maxArea, area);
+
+            // Move the pointer at the smaller height
+            if (height[left] < height[right]) {
+                left++;
+            } else {
+                right--;
+            }
+        }
+
+        return maxArea;
     }
-
-    return ans;
-  }
 };
