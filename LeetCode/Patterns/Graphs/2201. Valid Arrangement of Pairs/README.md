@@ -8,8 +8,8 @@
 Array, Depth-First Search, Graph Theory, Eulerian Circuit, Eulerian Path, Semi-Eulerian Graph
 
 ### 🚀 Performance
-- **Runtime:** 1026 ms
-- **Memory:** 474.5 MB
+- **Runtime:** N/A
+- **Memory:** N/A
 
 ---
 
