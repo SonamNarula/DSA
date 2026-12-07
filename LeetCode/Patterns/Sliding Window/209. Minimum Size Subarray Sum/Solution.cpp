@@ -1,25 +1,25 @@
 class Solution {
 public:
     int minSubArrayLen(int target, vector<int>& nums) {
+
         int n = nums.size();
-        int i = 0, j = 0;
+        int left = 0;
+        int minLen = INT_MAX;
+        int windowSum = 0;
 
-        int minL = INT_MAX;
+        for (int right = 0; right < n; right++) {
+            windowSum += nums[right];
 
-        int sum = 0;
+            while (windowSum >= target) {
+                minLen = min(minLen, right - left + 1);
 
-        while (j < n) {
-            sum += nums[j]; // increasing window size
+                windowSum -= nums[left];
 
-            while (sum >= target) {
-                minL = min(minL, j - i + 1);
-
-                // shrinking the window
-                sum -= nums[i];
-                i++;
+                left++;
             }
-            j++;
         }
-        return minL == INT_MAX ? 0 : minL;
+
+        // If no valid subarray was found, return 0
+        return minLen == INT_MAX ? 0 : minLen;
     }
 };
