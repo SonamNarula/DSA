@@ -8,8 +8,8 @@
 Array, Two Pointers
 
 ### 🚀 Performance
-- **Runtime:** 1 ms
-- **Memory:** 23.9 MB
+- **Runtime:** N/A
+- **Memory:** N/A
 
 ---
 
