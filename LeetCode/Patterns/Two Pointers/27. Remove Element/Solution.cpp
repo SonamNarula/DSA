@@ -1,12 +1,16 @@
 class Solution {
- public:
-  int removeElement(vector<int>& nums, int val) {
-    int i = 0;
+public:
+    int removeElement(vector<int>& nums, int val) {
+        int n = nums.size();
 
-    for (const int num : nums)
-      if (num != val)
-        nums[i++] = num;
-
-    return i;
-  }
+        int i = 0; 
+        for(int j = 0;j<n;j++){
+            if(nums[j] != val){
+                nums[i] = nums[j];
+                i++;
+            }
+        }
+        return i;
+        
+    }
 };
