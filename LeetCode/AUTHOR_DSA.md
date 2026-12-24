@@ -3,7 +3,7 @@
 Track your progress on the Curated 100hrs DSA core interview preparation list.
 
 ## Progress
-- **Completed:** 31 / 238 (13.0%)
+- **Completed:** 32 / 238 (13.4%)
 
 ---
 
@@ -141,7 +141,7 @@ Track your progress on the Curated 100hrs DSA core interview preparation list.
 - [ ] Jump Game
 - [ ] Stone Game
 - [ ] Matchsticks to Square
-- [ ] Bulb Switcher
+- [x] [Bulb Switcher](./C++/Medium/319. Bulb Switcher/)
 
 ### 📂 MODULE  3.11: COMBINATORIAL ARRAYS Pasca
 - [ ] s Triangle
